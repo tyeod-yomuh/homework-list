@@ -1,0 +1,28 @@
+{
+  "date": "2026-11-30",
+  "label": "11月30日 周一",
+  "key": "hw-list-2026-11-30",
+  "photo": "",
+  "items": [
+    {
+      "text": "P70-71 原文抄1遍、注释抄1遍",
+      "subject": "语文",
+      "done": false
+    },
+    {
+      "text": "抄1遍并背",
+      "subject": "英语",
+      "done": false
+    },
+    {
+      "text": "课本 P57 翻译",
+      "subject": "英语",
+      "done": false
+    },
+    {
+      "text": "抄一课",
+      "subject": "历史",
+      "done": false
+    }
+  ]
+}
