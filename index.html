@@ -789,11 +789,19 @@
       PHOTO = d.photo || '';
       document.querySelector('.date').textContent = d.label || '';
 
+      var REV = d.rev || '';
       try { items = JSON.parse(sGet(KEY)) || null; } catch(e) { items = null; }
-      if(!items){
-        items = d.items || [];
-        save();
+      /* 同一天清单被改过（rev 变了）：以线上为准，按 科目+内容 保留已勾选 */
+      if(items && REV && sGet(KEY + '-rev') !== REV){
+        var oldDone = {};
+        items.forEach(function(it){ if(it.done) oldDone[(it.subject||'') + '|' + it.text] = 1; });
+        items = (d.items || []).map(function(it){
+          return { text: it.text, subject: it.subject, done: !!(oldDone[(it.subject||'') + '|' + it.text]) };
+        });
       }
+      if(!items){ items = d.items || []; }
+      if(REV) sSet(KEY + '-rev', REV);
+      save();
 
       lastSubject = sGet(KEY + '-last') || '';
 

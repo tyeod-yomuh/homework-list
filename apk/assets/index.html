@@ -797,40 +797,36 @@
     "date": "2026-12-01",
     "label": "12月1日 周二",
     "key": "hw-list-2026-12-01",
+    "rev": "2026-12-01-2",
     "photo": "",
     "items": [
       {
-        "text": "基训 P66",
+        "text": "基础训练 P66",
         "subject": "物理",
         "done": false
       },
       {
-        "text": "试卷 67-68",
+        "text": "试卷 67-68 页",
         "subject": "化学",
         "done": false
       },
       {
-        "text": "价值观",
-        "subject": "政治",
+        "text": "6题",
+        "subject": "历史",
         "done": false
       },
       {
-        "text": "刷题",
+        "text": "剩下的题目",
         "subject": "数学",
         "done": false
       },
       {
-        "text": "基训 1课时",
+        "text": "基训 一课（抄、译、背）",
         "subject": "英语",
         "done": false
       },
       {
-        "text": "CYB 做1段",
-        "subject": "英语",
-        "done": false
-      },
-      {
-        "text": "听力",
+        "text": "最后一段 听单词",
         "subject": "英语",
         "done": false
       }
@@ -844,7 +840,16 @@
     document.querySelector('.date').textContent = d.label || '';
 
     var serverItems = d.items || [];
+    var REV = d.rev || '';
     try { items = JSON.parse(sGet(KEY)) || null; } catch(e) { items = null; }
+    if(items && REV && sGet(KEY + '-rev') !== REV){
+      var oldDone = {};
+      items.forEach(function(it){ if(it.done) oldDone[(it.subject||'') + '|' + it.text] = 1; });
+      items = serverItems.map(function(it, i){
+        return { text: it.text, subject: it.subject, done: !!oldDone[(it.subject||'') + '|' + it.text], skipped: false, wid: i };
+      });
+    }
+    if(REV) sSet(KEY + '-rev', REV);
     if(!items){
       items = serverItems.map(function(it, i){
         return { text: it.text, subject: it.subject, done: !!it.done, skipped: false, wid: i };
