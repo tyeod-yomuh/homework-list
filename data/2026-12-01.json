@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-01",
+  "label": "12月1日 周二",
+  "key": "hw-list-2026-12-01",
+  "photo": "",
+  "items": [
+    {
+      "text": "基训 P66",
+      "subject": "物理",
+      "done": false
+    },
+    {
+      "text": "试卷 67-68",
+      "subject": "化学",
+      "done": false
+    },
+    {
+      "text": "价值观",
+      "subject": "政治",
+      "done": false
+    },
+    {
+      "text": "刷题",
+      "subject": "数学",
+      "done": false
+    },
+    {
+      "text": "基训 1课时",
+      "subject": "英语",
+      "done": false
+    },
+    {
+      "text": "CYB 做1段",
+      "subject": "英语",
+      "done": false
+    },
+    {
+      "text": "听力",
+      "subject": "英语",
+      "done": false
+    }
+  ]
+}

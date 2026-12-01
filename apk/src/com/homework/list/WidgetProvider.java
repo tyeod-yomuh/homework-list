@@ -39,7 +39,7 @@ public class WidgetProvider extends AppWidgetProvider {
 
     /** 断网兜底：与 App 内置一致（最近一次作业），发布时同步更新 */
     private static final String FALLBACK_JSON =
-        "{\"date\": \"2026-11-30\", \"label\": \"11月30日 周一\", \"key\": \"hw-list-2026-11-30\", \"photo\": \"\", \"items\": [{\"text\": \"P70-71 原文抄1遍、注释抄1遍\", \"subject\": \"语文\", \"done\": false}, {\"text\": \"抄1遍并背\", \"subject\": \"英语\", \"done\": false}, {\"text\": \"课本 P57 翻译\", \"subject\": \"英语\", \"done\": false}, {\"text\": \"抄一课\", \"subject\": \"历史\", \"done\": false}]}";
+        "{\"date\": \"2026-12-01\", \"label\": \"12月1日 周二\", \"key\": \"hw-list-2026-12-01\", \"photo\": \"\", \"items\": [{\"text\": \"基训 P66\", \"subject\": \"物理\", \"done\": false}, {\"text\": \"试卷 67-68\", \"subject\": \"化学\", \"done\": false}, {\"text\": \"价值观\", \"subject\": \"政治\", \"done\": false}, {\"text\": \"刷题\", \"subject\": \"数学\", \"done\": false}, {\"text\": \"基训 1课时\", \"subject\": \"英语\", \"done\": false}, {\"text\": \"CYB 做1段\", \"subject\": \"英语\", \"done\": false}, {\"text\": \"听力\", \"subject\": \"英语\", \"done\": false}]}";
 
     @Override
     public void onUpdate(Context context, AppWidgetManager mgr, int[] ids) {
