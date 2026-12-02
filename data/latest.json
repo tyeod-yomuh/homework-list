@@ -1,38 +1,43 @@
 {
-  "date": "2026-12-01",
-  "label": "12月1日 周二",
-  "key": "hw-list-2026-12-01",
-  "rev": "2026-12-01-2",
+  "date": "2026-12-02",
+  "label": "12月2日 周三",
+  "key": "hw-list-2026-12-02",
+  "rev": "2026-12-02-1",
   "photo": "",
   "items": [
     {
-      "text": "基础训练 P66",
+      "text": "基础训练 P74-75",
       "subject": "物理",
       "done": false
     },
     {
-      "text": "试卷 67-68 页",
+      "text": "P55-57",
       "subject": "化学",
       "done": false
     },
     {
-      "text": "6题",
-      "subject": "历史",
-      "done": false
-    },
-    {
-      "text": "剩下的题目",
+      "text": "基础训练 三页",
       "subject": "数学",
       "done": false
     },
     {
-      "text": "基训 一课（抄、译、背）",
+      "text": "抄一背（文章）",
       "subject": "英语",
       "done": false
     },
     {
-      "text": "最后一段 听单词",
+      "text": "12 个短语",
       "subject": "英语",
+      "done": false
+    },
+    {
+      "text": "基础训练 往后一个课时",
+      "subject": "英语",
+      "done": false
+    },
+    {
+      "text": "四首诗 抄一遍",
+      "subject": "语文",
       "done": false
     }
   ]
