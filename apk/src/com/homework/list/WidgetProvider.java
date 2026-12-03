@@ -39,7 +39,7 @@ public class WidgetProvider extends AppWidgetProvider {
 
     /** 断网兜底：与 App 内置一致（最近一次作业），发布时同步更新 */
     private static final String FALLBACK_JSON =
-        "{\"date\": \"2026-12-02\", \"label\": \"12月2日 周三\", \"key\": \"hw-list-2026-12-02\", \"rev\": \"2026-12-02-1\", \"photo\": \"\", \"items\": [{\"text\": \"基础训练 P74-75\", \"subject\": \"物理\", \"done\": false}, {\"text\": \"P55-57\", \"subject\": \"化学\", \"done\": false}, {\"text\": \"基础训练 三页\", \"subject\": \"数学\", \"done\": false}, {\"text\": \"抄一背（文章）\", \"subject\": \"英语\", \"done\": false}, {\"text\": \"12 个短语\", \"subject\": \"英语\", \"done\": false}, {\"text\": \"基础训练 往后一个课时\", \"subject\": \"英语\", \"done\": false}, {\"text\": \"四首诗 抄一遍\", \"subject\": \"语文\", \"done\": false}]}";
+        "{\"date\": \"2026-12-03\", \"label\": \"12月3日 周四\", \"key\": \"hw-list-2026-12-03\", \"rev\": \"2026-12-03-1\", \"photo\": \"\", \"items\": [{\"text\": \"P68-69\", \"subject\": \"物理\", \"done\": false}, {\"text\": \"往后写 3 页\", \"subject\": \"数学\", \"done\": false}, {\"text\": \"26课 第6、7段（中文、英文各抄一遍）\", \"subject\": \"语文\", \"done\": false}, {\"text\": \"12 个短语\", \"subject\": \"英语\", \"done\": false}]}";
 
     @Override
     public void onUpdate(Context context, AppWidgetManager mgr, int[] ids) {
