@@ -39,7 +39,7 @@ public class WidgetProvider extends AppWidgetProvider {
 
     /** 断网兜底：与 App 内置一致（最近一次作业），发布时同步更新 */
     private static final String FALLBACK_JSON =
-        "{\"date\": \"2026-12-06\", \"label\": \"12月6日 周日\", \"key\": \"hw-list-2026-12-06\", \"rev\": \"2026-12-06-1\", \"photo\": \"\", \"items\": [{\"text\": \"集训 P76-77\", \"subject\": \"物理\", \"done\": false}, {\"text\": \"一课时\", \"subject\": \"化学\", \"done\": false}, {\"text\": \"基础训练 专题一\", \"subject\": \"历史\", \"done\": false}, {\"text\": \"基础训练 P92-93\", \"subject\": \"语文\", \"done\": false}, {\"text\": \"短语 背书\", \"subject\": \"英语\", \"done\": false}, {\"text\": \"基础训练 一课时\", \"subject\": \"英语\", \"done\": false}, {\"text\": \"采蜜本\", \"subject\": \"英语\", \"done\": false}, {\"text\": \"往后写 两页\", \"subject\": \"数学\", \"done\": false}]}";
+        "{\"date\": \"2026-12-13\", \"label\": \"12月13日 周日\", \"key\": \"hw-list-2026-12-13\", \"rev\": \"2026-12-13-1\", \"photo\": \"\", \"items\": [{\"text\": \"一张试卷\", \"subject\": \"物理\", \"done\": false}, {\"text\": \"P67-71\", \"subject\": \"化学\", \"done\": false}, {\"text\": \"一张试卷\", \"subject\": \"数学\", \"done\": false}, {\"text\": \"P73-74\", \"subject\": \"语文\", \"done\": false}, {\"text\": \"12 个短语 抄 1 遍\", \"subject\": \"英语\", \"done\": false}, {\"text\": \"一课时练习\", \"subject\": \"英语\", \"done\": false}, {\"text\": \"采蜜本\", \"subject\": \"英语\", \"done\": false}]}";
 
     @Override
     public void onUpdate(Context context, AppWidgetManager mgr, int[] ids) {
